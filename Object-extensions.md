@@ -1,4 +1,3 @@
-## Object extensions
 ### 1. Object.prototype.isArray()
 > The **isArray()** method determines whether the tested object is Array.
 
