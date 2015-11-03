@@ -1,0 +1,34 @@
+Welcome to the Colibri wiki!
+
+### Setup & Dependencies
+### [Object extensions](#object)
+1. Object.prototype.isArray()
+2. Object.prototype.isString()
+3. Object.prototype.isFunction()
+4. Object.prototype.clone()
+
+### [Number extensions](#number)
+1. Number.isInteger()
+2. Number.isFloat()
+
+### [String extensions](#string)
+1. String.prototype.trim()
+2. String.prototype.indexOfInsensitive()
+3. String.prototype.endsWith()
+4. String.prototype.endsWithInsensitive()
+5. String.prototype.startsWith()
+6. String.prototype.startsWithInsensitive()
+
+### [Date extensions](#date)
+1. Date.prototype.addDays()
+
+### [Array extensions](#array)
+1. Array.prototype.last()
+2. Array.prototype.first()
+3. Array.prototype.isEmpty()
+4. Array.prototype.isNotEmpty()
+5. Array.prototype.removeEmpty()
+6. Array.prototype.contains()
+7. Array.prototype.indexOfInsensitive()
+8. Array.prototype.max()
+9. Array.prototype.min()
