@@ -1,4 +1,3 @@
-## Setup & Dependencies
 colibri.js does not have any dependencies
 
 ```html
