@@ -1,4 +1,3 @@
-## Date extensions
 ### 1. Date.prototype.addDays()
 > The **addDays()** method adds specified number of days to current value.
 
