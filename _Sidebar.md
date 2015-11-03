@@ -1,5 +1,7 @@
 **[Home](https://github.com/Sufflavus/Colibri/wiki/Hime)**
+
 **[Setup & Dependencies](https://github.com/Sufflavus/Colibri/wiki/Setup-&-Dependencies)**
+
 **[Object extensions](https://github.com/Sufflavus/Colibri/wiki/Object-extensions)**
 - Object.prototype.isArray()
 - Object.prototype.isString()
