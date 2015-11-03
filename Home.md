@@ -22,7 +22,7 @@ Welcome to the Colibri wiki!
 #### [Date extensions](https://github.com/Sufflavus/Colibri/wiki/Date-extensions)
 1. Date.prototype.addDays()
 
-#### [Array extensions](#array)
+#### [Array extensions](https://github.com/Sufflavus/Colibri/wiki/Array-extensions)
 1. Array.prototype.last()
 2. Array.prototype.first()
 3. Array.prototype.isEmpty()
