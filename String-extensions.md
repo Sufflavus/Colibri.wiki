@@ -1,4 +1,3 @@
-## String extensions
 ### 1. String.prototype.trim()
 > The **trim()** method removes spaces from the beginning and the ending of the string but not from the middle of the string.
 
