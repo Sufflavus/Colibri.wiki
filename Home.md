@@ -19,7 +19,7 @@ Welcome to the Colibri wiki!
 5. String.prototype.startsWith()
 6. String.prototype.startsWithInsensitive()
 
-#### [Date extensions](#date)
+#### [Date extensions](https://github.com/Sufflavus/Colibri/wiki/Date-extensions)
 1. Date.prototype.addDays()
 
 #### [Array extensions](#array)
