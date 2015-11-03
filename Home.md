@@ -7,7 +7,7 @@ Welcome to the Colibri wiki!
 3. Object.prototype.isFunction()
 4. Object.prototype.clone()
 
-#### [Number extensions](#number)
+#### [Number extensions](https://github.com/Sufflavus/Colibri/wiki/Number-extensions)
 1. Number.isInteger()
 2. Number.isFloat()
 
