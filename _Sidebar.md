@@ -1,17 +1,16 @@
-Home
-Setup & Dependencies
-List of extensions
-- [Object extensions](#object)
--- Object.prototype.isArray()
--- Object.prototype.isString()
--- Object.prototype.isFunction()
--- Object.prototype.clone()
+*[Home](https://github.com/Sufflavus/Colibri/wiki/Hime)*
+*[Setup & Dependencies](https://github.com/Sufflavus/Colibri/wiki/Setup-&-Dependencies)*
+*[Object extensions](https://github.com/Sufflavus/Colibri/wiki/Object-extensions)*
+- Object.prototype.isArray()
+- Object.prototype.isString()
+- Object.prototype.isFunction()
+- Object.prototype.clone()
 
--[Number extensions](#number)
+*[Number extensions](https://github.com/Sufflavus/Colibri/wiki/Number-extensions)*
 -- Number.isInteger()
 -- Number.isFloat()
 
-- [String extensions](#string)
+*[String extensions](https://github.com/Sufflavus/Colibri/wiki/String-extensions)*
 -- String.prototype.trim()
 -- String.prototype.indexOfInsensitive()
 -- String.prototype.endsWith()
@@ -19,10 +18,10 @@ List of extensions
 -- String.prototype.startsWith()
 -- String.prototype.startsWithInsensitive()
 
-- [Date extensions](#date)
+*[Date extensions](https://github.com/Sufflavus/Colibri/wiki/Date-extensions)*
 -- Date.prototype.addDays()
 
-- [Array extensions](#array)
+*[Array extensions](https://github.com/Sufflavus/Colibri/wiki/Array-extensions)*
 -- Array.prototype.last()
 -- Array.prototype.first()
 -- Array.prototype.isEmpty()
