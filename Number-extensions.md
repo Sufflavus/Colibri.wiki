@@ -1,4 +1,3 @@
-## Number extensions
 ### 1. Number.isInteger()
 > The **isInteger()** method determines whether the passed value is an integer.
 
