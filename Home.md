@@ -11,7 +11,7 @@ Welcome to the Colibri wiki!
 1. Number.isInteger()
 2. Number.isFloat()
 
-#### [String extensions](#string)
+#### [String extensions](https://github.com/Sufflavus/Colibri/wiki/String-extensions)
 1. String.prototype.trim()
 2. String.prototype.indexOfInsensitive()
 3. String.prototype.endsWith()
