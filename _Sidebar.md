@@ -2,6 +2,10 @@
 
 **[Setup & Dependencies](https://github.com/Sufflavus/Colibri/wiki/Setup-&-Dependencies)**
 
+**[Browsers support](https://github.com/Sufflavus/Colibri/wiki/Browsers-support)**
+
+**[Tests](https://github.com/Sufflavus/Colibri/wiki/Tests)**
+
 **[Object extensions](https://github.com/Sufflavus/Colibri/wiki/Object-extensions)**
 - Object.prototype.isArray()
 - Object.prototype.isString()
