@@ -1,0 +1,1 @@
+Functionality is tested in Chrome >= 46, Opera >= 33.0, Firefox >= 31.0, IE >= 11
