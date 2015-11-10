@@ -1,6 +1,8 @@
 Welcome to the Colibri wiki!
 
 #### [Setup & Dependencies](https://github.com/Sufflavus/Colibri/wiki/Setup-&-Dependencies)
+#### [Browsers support](https://github.com/Sufflavus/Colibri/wiki/Browsers-support)
+#### [Tests](https://github.com/Sufflavus/Colibri/wiki/Tests)
 #### [Object extensions](https://github.com/Sufflavus/Colibri/wiki/Object-extensions)
 1. Object.prototype.isArray()
 2. Object.prototype.isString()
