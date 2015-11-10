@@ -6,7 +6,6 @@ colibri.js does not have any dependencies
 </head>
 <body>
 
-    <script src="../src/colibri.js"></script>
-    <script src="../src/colibri-utils.js"></script>
+    <script src="../src/colibri.js"></script>    
 </body>
 ```
