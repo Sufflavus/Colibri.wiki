@@ -1,4 +1,4 @@
-**[Home](https://github.com/Sufflavus/Colibri/wiki/Hime)**
+**[Home](https://github.com/Sufflavus/Colibri/wiki/Home)**
 
 **[Setup & Dependencies](https://github.com/Sufflavus/Colibri/wiki/Setup-&-Dependencies)**
 
