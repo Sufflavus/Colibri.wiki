@@ -1,1 +1,1 @@
-[Home](https://github.com/Sufflavus/Colibri/wiki/Home)
+[Home](https://github.com/Sufflavus/Colibri/wiki/Home) | [LICENSE](https://github.com/Sufflavus/Colibri/blob/master/LICENSE)
