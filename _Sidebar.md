@@ -33,3 +33,5 @@
 - Array.prototype.indexOfInsensitive()
 - Array.prototype.max()
 - Array.prototype.min()
+
+**[LICENSE](https://github.com/Sufflavus/Colibri/blob/master/LICENSE)**
