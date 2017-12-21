@@ -191,3 +191,22 @@ The smalest one element of the array or **undefined** if array is empty.
 [].min();               // undefined
 ["Lorem", 1, 5].min();  // error
 ```
+### 10. Array.prototype.flatten()
+> The **flatten()** converts two-dimencional array to one-dimensional array.
+
+#### Syntax
+```js
+array.flatten()
+```
+
+#### Return Value
+New one-dimensional array that contains all the elements of two-dimencional array.
+
+#### Examples
+
+```js
+[[1, 2, 3], 4, 5, ["six", "seven", 8], []].flatten();                       // [1, 2, 3, 4, 5, "six", "seven", 8]
+[[1, 2, [3, 4], 5], ["six", "seven", [8, 9, 10, [11, 12, 13]]]].flatten();  // [1, 2, [3, 4], 5, 'six', 'seven', [8, 9, 10, [11, 12, 13]]]
+[1, 2, 3, 4, 5, "six", "seven", 8].flatten();                               // [1, 2, 3, 4, 5, "six", "seven", 8]
+[].flatten();                                                               // []
+```
