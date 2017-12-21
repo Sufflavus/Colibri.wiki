@@ -191,7 +191,29 @@ The smalest one element of the array or **undefined** if array is empty.
 [].min();               // undefined
 ["Lorem", 1, 5].min();  // error
 ```
-### 10. Array.prototype.flatten()
+
+
+### 10. Array.prototype.distinct()
+> The **distinct()** method returns a new array with distinct elements from source array by using strict equality (the same method used by the === or triple-equals operator).
+
+#### Syntax
+```js
+array.distinct()
+```
+
+_For more information visit [developer.mozilla.org](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/min)_
+
+#### Return Value
+New array that contains distinct elements from an array.
+
+#### Examples
+
+```js
+[1, 2, 1, 2, 5, 1, 3, "one"].distinct();  // [1, 2, 5, 3, "one"]
+[].distinct();                            // []
+```
+
+### 11. Array.prototype.flatten()
 > The **flatten()** converts two-dimencional array to one-dimensional array.
 
 #### Syntax
