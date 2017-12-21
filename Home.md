@@ -34,5 +34,6 @@ Welcome to the Colibri wiki!
 7. Array.prototype.indexOfInsensitive()
 8. Array.prototype.max()
 9. Array.prototype.min()
+10. Array.prototype.flatten()
 
 #### [LICENSE](https://github.com/Sufflavus/Colibri/blob/master/LICENSE)
