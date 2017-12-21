@@ -201,7 +201,7 @@ The smalest one element of the array or **undefined** if array is empty.
 array.distinct()
 ```
 
-_For more information visit [developer.mozilla.org](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/min)_
+_For more information visit [developer.mozilla.org](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Comparison_Operators#Using_the_Equality_Operators)_
 
 #### Return Value
 New array that contains distinct elements from an array.
